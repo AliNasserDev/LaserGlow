@@ -6,7 +6,7 @@
 
 // ---- Deployment URL (used by the "Share on X" button) -----------------
 // Set after publishing. Update this constant once the site is live.
-const SITE_URL = 'https://AliNasserDev.github.io/LaserGlow/';
+const SITE_URL = 'https://alinasserdev.github.io/LaserGlow/';
 
 // ---- Config (driven by the UI) ----------------------------------------
 const cfg = {
